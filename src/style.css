@@ -1,0 +1,10 @@
+/* ملّف بسيط: شاشة كاملة + بدون سكرول */
+html, body {
+  margin: 0;
+  height: 100%;
+}
+#bg {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
